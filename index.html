@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LEAR Marketing | 뉴욕과 뉴저지 병원, 로컬 비즈니스를 위한 디지털 마케팅</title>
+<meta name="description" content="뉴욕과 뉴저지의 한인 병원, 한의원, 치과, 피부과와 동네 가게를 위한 디지털 마케팅 파트너. 구글 비즈니스 프로필, 예약 동선, 숏폼, 다국어 채널을 한 사람이 진단하고 운영합니다.">
+<meta name="theme-color" content="#0F1D2B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LEAR Marketing | 예약으로 이어지는 마케팅">
+<meta property="og:description" content="뉴욕과 뉴저지의 한인 병원과 로컬 비즈니스를 위한 디지털 마케팅. 채널을 한 사람이 끝까지 봅니다.">
+<meta property="og:locale" content="ko_KR">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230F1D2B'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23F8F5EF' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Noto+Serif+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0F1D2B;
+    --ink-deep:#08131D;
+    --ink-soft:#1A2B3B;
+    --body:#3B4957;
+    --muted:#6D7A87;
+    --paper:#F8F5EF;
+    --paper-2:#EFE9DE;
+    --line:#DDD5C7;
+    --line-dark:rgba(248,245,239,.18);
+    --accent:#AE5230;
+    --accent-bright:#E09168;
+    --display:"Instrument Serif","Noto Serif KR",Georgia,serif;
+    --serif:"Noto Serif KR",Georgia,serif;
+    --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    --max:1240px;
+    --pad:clamp(20px,4.6vw,48px);
+    --ease:cubic-bezier(.2,.65,.3,1);
+  }
+
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--paper);color:var(--body);
+    font-family:var(--sans);font-size:16px;line-height:1.8;
+    font-weight:400;letter-spacing:-0.012em;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+  }
+  a{color:inherit;text-decoration:none}
+  p{margin:0}
+  img{max-width:100%;display:block}
+  ::selection{background:var(--accent);color:#fff}
+  h1,h2,h3,h4{margin:0;font-weight:500;letter-spacing:-0.03em;line-height:1.3;color:var(--ink)}
+
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:12px 18px;z-index:300}
+  .skip:focus{left:12px;top:12px}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+
+  /* ============ header ============ */
+  .site-header{position:fixed;inset:0 0 auto;z-index:200;transition:background .4s var(--ease),border-color .4s var(--ease)}
+  .site-header .inner{
+    display:flex;align-items:center;justify-content:space-between;gap:24px;
+    height:84px;max-width:var(--max);margin:0 auto;padding:0 var(--pad);
+  }
+  .brand{
+    font-family:var(--display);font-size:1.22rem;letter-spacing:.02em;color:var(--ink);
+    display:flex;align-items:baseline;gap:10px;white-space:nowrap;
+  }
+  .brand span{
+    font-family:var(--sans);font-size:.56rem;letter-spacing:.32em;font-weight:600;
+    color:var(--muted);text-transform:uppercase;
+  }
+  .nav{display:flex;gap:34px;align-items:center}
+  .nav a{
+    font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;
+    color:var(--ink-soft);padding:4px 0;position:relative;
+  }
+  .nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-3px;height:1px;background:var(--accent);transition:right .35s var(--ease)}
+  .nav a:hover::after{right:0}
+  .head-actions{display:flex;align-items:center;gap:12px}
+  .pill{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:.72rem;letter-spacing:.06em;font-weight:500;
+    border:1px solid var(--ink);border-radius:999px;padding:11px 22px;
+    color:var(--ink);background:transparent;
+    transition:background .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease);
+    white-space:nowrap;
+  }
+  .pill:hover{background:var(--ink);color:var(--paper)}
+  .pill.solid{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .pill.solid:hover{background:var(--accent);border-color:var(--accent)}
+  .menu-btn{
+    display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:999px;
+    background:transparent;cursor:pointer;position:relative;
+  }
+  .menu-btn i{
+    position:absolute;left:13px;right:13px;height:1px;background:var(--ink);
+    transition:transform .3s var(--ease),opacity .3s;
+  }
+  .menu-btn i:nth-child(1){top:17px}
+  .menu-btn i:nth-child(2){top:26px}
+  .menu-btn[aria-expanded="true"] i:nth-child(1){transform:translateY(4.5px) rotate(45deg)}
+  .menu-btn[aria-expanded="true"] i:nth-child(2){transform:translateY(-4.5px) rotate(-45deg)}
+  .is-stuck{
+    background:rgba(248,245,239,.92);
+    -webkit-backdrop-filter:saturate(150%) blur(12px);
+    backdrop-filter:saturate(150%) blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .menu-panel{
+    display:none;position:fixed;inset:84px 0 auto;z-index:190;
+    background:var(--paper);border-bottom:1px solid var(--line);
+    padding:18px var(--pad) 30px;
+  }
+  .menu-panel a{
+    display:block;padding:14px 0;border-bottom:1px solid var(--line);
+    font-size:.86rem;letter-spacing:.04em;color:var(--ink);
+  }
+  .menu-panel a:last-child{border-bottom:0}
+  @media (max-width:1020px){
+    .nav{display:none}
+    .menu-btn{display:block}
+    .site-header .inner{height:70px}
+    .menu-panel{inset-block-start:70px}
+    .brand{font-size:1.1rem}
+  }
+  @media (max-width:520px){
+    .head-actions .pill{padding:10px 16px;font-size:.68rem}
+  }
+
+  /* ============ hero ============ */
+  .hero{
+    position:relative;
+    padding:calc(84px + clamp(28px,5vh,56px)) 0 0;
+    background:
+      radial-gradient(1000px 560px at 82% -10%, rgba(174,82,48,.10), transparent 60%),
+      var(--paper);
+  }
+  .topline{
+    display:flex;justify-content:space-between;align-items:baseline;gap:24px;
+    border-bottom:1px solid var(--line);padding-bottom:14px;
+    font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:500;
+  }
+  .topline .dot{color:var(--accent)}
+  .wordmark{
+    font-family:var(--display);font-weight:400;
+    font-size:clamp(34px,10.1vw,150px);
+    line-height:.9;letter-spacing:-0.028em;
+    color:var(--ink);
+    padding:clamp(22px,3.4vw,40px) 0 clamp(6px,1vw,10px);
+    white-space:nowrap;
+  }
+  .wordmark .mark{display:block}
+  .company-mark{
+    display:flex;align-items:center;justify-content:flex-end;gap:18px;
+    margin-top:clamp(10px,1.6vw,18px);
+  }
+  .company-mark::before{content:"";height:1px;flex:1;background:var(--line)}
+  .company-mark span{
+    font-size:clamp(10px,.88vw,12px);letter-spacing:.3em;
+    font-weight:600;color:var(--muted);font-family:var(--sans);
+  }
+  .hero-body{
+    display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(28px,5vw,72px);
+    align-items:start;border-top:1px solid var(--line);
+    margin-top:clamp(34px,4vw,54px);padding-top:clamp(26px,3vw,40px);
+  }
+  .hero-body h2{
+    font-family:var(--serif);font-size:clamp(1.6rem,3.15vw,2.72rem);
+    line-height:1.42;letter-spacing:-0.045em;color:var(--ink);max-width:14.5em;
+  }
+  .hero-body h2 em{font-style:normal;color:var(--accent)}
+  .hero-lead{font-size:.98rem;line-height:1.9;color:var(--body);max-width:34em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .btn{
+    display:inline-flex;align-items:center;gap:12px;
+    font-size:.78rem;letter-spacing:.03em;font-weight:500;
+    padding:16px 28px;border-radius:999px;border:1px solid transparent;
+    transition:background .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease),transform .3s var(--ease);
+  }
+  .btn .ar{transition:transform .3s var(--ease)}
+  .btn:hover .ar{transform:translateX(5px)}
+  .btn-dark{background:var(--ink);color:var(--paper)}
+  .btn-dark:hover{background:var(--accent)}
+  .btn-line{border-color:var(--line);color:var(--ink)}
+  .btn-line:hover{border-color:var(--ink)}
+  .hero-facts{
+    display:grid;grid-template-columns:repeat(3,1fr);
+    border-top:1px solid var(--line);margin-top:clamp(40px,6vw,74px);
+  }
+  .fact{padding:22px 26px 26px 0;border-right:1px solid var(--line)}
+  .fact:last-child{border-right:0}
+  .fact:not(:first-child){padding-left:26px}
+  .fact dt{font-size:.6rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:8px}
+  .fact dd{margin:0;font-size:.86rem;color:var(--ink);line-height:1.6}
+  @media (max-width:900px){
+    .hero-body{grid-template-columns:1fr;gap:26px}
+    .hero-facts{grid-template-columns:1fr;margin-top:36px}
+    .fact{border-right:0;border-bottom:1px solid var(--line);padding:16px 0}
+    .fact:not(:first-child){padding-left:0}
+    .fact:last-child{border-bottom:0}
+  }
+
+  /* ============ ticker ============ */
+  .ticker{
+    border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);
+    background:var(--ink);color:var(--paper);
+    overflow:hidden;margin-top:clamp(48px,7vw,92px);
+  }
+  .ticker-track{display:flex;width:max-content;animation:slide 42s linear infinite}
+  .ticker:hover .ticker-track{animation-play-state:paused}
+  .ticker-set{display:flex;align-items:center;flex-shrink:0}
+  .ticker-item{
+    display:flex;align-items:center;gap:26px;padding:16px 0;
+    font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:rgba(248,245,239,.86);
+    white-space:nowrap;
+  }
+  .ticker-item::after{content:"";width:4px;height:4px;border-radius:50%;background:var(--accent-bright);margin:0 26px}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion:reduce){
+    .ticker-track{animation:none}
+  }
+
+  /* ============ section base ============ */
+  .sec{padding:clamp(72px,9.5vw,132px) 0}
+  .sec-label{
+    display:flex;align-items:center;gap:16px;
+    font-size:.64rem;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:var(--muted);
+    margin-bottom:26px;
+  }
+  .sec-label b{font-family:var(--display);font-size:.95rem;letter-spacing:.04em;color:var(--accent);font-weight:400}
+  .sec-label::after{content:"";flex:0 0 74px;height:1px;background:var(--line)}
+  .sec h2{
+    font-family:var(--serif);font-size:clamp(1.7rem,3.4vw,2.9rem);
+    line-height:1.38;letter-spacing:-0.045em;max-width:20em;
+  }
+  .sec-intro{margin-top:22px;font-size:1rem;line-height:1.9;max-width:40em;color:var(--body)}
+  .sec-head{margin-bottom:clamp(40px,5.5vw,70px)}
+  .sec-head.split{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(28px,5vw,70px);align-items:end;max-width:none}
+  .sec-head.split .sec-intro{margin-top:0}
+  @media (max-width:860px){
+    .sec-head.split{grid-template-columns:1fr;align-items:start;gap:24px}
+  }
+
+  /* ============ principles ============ */
+  .principle-grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+  .principle{
+    padding:clamp(28px,3.4vw,44px) clamp(22px,3vw,40px);
+    border-bottom:1px solid var(--line);
+    display:grid;grid-template-columns:auto 1fr;gap:0 clamp(18px,2.4vw,30px);
+  }
+  .principle:nth-child(odd){border-right:1px solid var(--line);padding-left:0}
+  .principle:nth-child(even){padding-right:0}
+  .principle .idx{
+    font-family:var(--display);font-size:clamp(1.5rem,2.4vw,2.1rem);line-height:1;
+    color:var(--accent);letter-spacing:0;padding-top:4px;
+  }
+  .principle h3{font-family:var(--sans);font-size:1.02rem;font-weight:600;letter-spacing:-0.02em;line-height:1.5;margin-bottom:10px;color:var(--ink)}
+  .principle p{font-size:.9rem;line-height:1.85;color:var(--body);max-width:32em}
+  @media (max-width:760px){
+    .principle-grid{grid-template-columns:1fr}
+    .principle:nth-child(odd){border-right:0;padding-left:0}
+    .principle:nth-child(even){padding-right:0}
+  }
+
+  /* ============ diagnosis (dark) ============ */
+  .diagnosis{
+    background:
+      radial-gradient(900px 500px at 88% 0%, rgba(174,82,48,.22), transparent 62%),
+      var(--ink);
+    color:rgba(248,245,239,.74);
+  }
+  .diagnosis h2,.diagnosis h3{color:var(--paper)}
+  .diagnosis .sec-label{color:rgba(248,245,239,.5)}
+  .diagnosis .sec-label::after{background:var(--line-dark)}
+  .diagnosis .sec-label b{color:var(--accent-bright)}
+  .diagnosis .sec-intro{color:rgba(248,245,239,.66)}
+  .leak{
+    font-family:var(--serif);font-size:clamp(1.02rem,1.5vw,1.22rem);line-height:1.8;
+    color:var(--paper);border-left:2px solid var(--accent-bright);
+    padding-left:20px;max-width:24em;
+  }
+  .diag-list{border-top:1px solid var(--line-dark);margin-top:clamp(30px,4vw,46px)}
+  .diag-row{
+    display:grid;grid-template-columns:78px minmax(0,1.02fr) minmax(0,.98fr);
+    gap:clamp(16px,3vw,44px);
+    padding:clamp(26px,3.2vw,38px) 0;
+    border-bottom:1px solid var(--line-dark);
+  }
+  .diag-row .num{
+    font-family:var(--display);font-size:clamp(1.7rem,2.5vw,2.3rem);line-height:1;
+    color:var(--accent-bright);
+  }
+  .diag-row h3{font-family:var(--sans);font-size:clamp(1rem,1.35vw,1.1rem);font-weight:600;letter-spacing:-0.02em;margin-bottom:10px}
+  .diag-row .q{font-size:.9rem;line-height:1.8;color:rgba(248,245,239,.66)}
+  .diag-fix{font-size:.86rem;line-height:1.8;color:rgba(248,245,239,.72);padding-top:2px}
+  .diag-fix b{
+    display:block;font-size:.58rem;letter-spacing:.22em;text-transform:uppercase;
+    color:rgba(248,245,239,.42);font-weight:600;margin-bottom:8px;
+  }
+  .diag-foot{
+    display:flex;flex-wrap:wrap;gap:18px 32px;justify-content:space-between;align-items:center;
+    margin-top:32px;font-size:.82rem;color:rgba(248,245,239,.55);
+  }
+  .diag-foot span{max-width:44em}
+  @media (max-width:900px){
+    .diag-row{grid-template-columns:52px 1fr;gap:14px 18px}
+    .diag-fix{grid-column:2}
+  }
+
+  /* ============ localization ============ */
+  .lang-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+  .lang{padding:clamp(26px,3vw,38px) clamp(20px,2.6vw,34px) clamp(30px,3.4vw,42px) 0;border-right:1px solid var(--line)}
+  .lang:last-child{border-right:0;padding-right:0}
+  .lang:not(:first-child){padding-left:clamp(20px,2.6vw,34px)}
+  .lang .native{
+    font-family:var(--display);font-size:clamp(1.5rem,2.4vw,2.05rem);line-height:1.1;color:var(--ink);
+    margin-bottom:6px;
+  }
+  .lang .native em{font-style:normal;font-family:var(--sans);font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);font-weight:600;display:block;margin-top:12px}
+  .lang h3{font-family:var(--sans);font-size:.92rem;font-weight:600;margin:20px 0 8px;color:var(--ink);letter-spacing:-0.01em}
+  .lang p{font-size:.86rem;line-height:1.85;color:var(--body)}
+  .lang ul{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:.82rem;line-height:1.65;color:var(--body)}
+  .lang li{padding-left:16px;position:relative}
+  .lang li::before{content:"";position:absolute;left:0;top:.68em;width:7px;height:1px;background:var(--accent)}
+  @media (max-width:860px){
+    .lang-grid{grid-template-columns:1fr}
+    .lang{border-right:0;border-bottom:1px solid var(--line);padding:26px 0 30px}
+    .lang:not(:first-child){padding-left:0}
+    .lang:last-child{border-bottom:0}
+  }
+
+  /* ============ services ============ */
+  .services{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .svc-list{border-top:1px solid var(--line)}
+  .svc{
+    display:grid;grid-template-columns:72px minmax(0,1fr) 260px;
+    gap:clamp(16px,3vw,44px);align-items:start;
+    padding:clamp(24px,3vw,34px) 0;border-bottom:1px solid var(--line);
+    transition:padding .3s var(--ease);
+  }
+  .svc:hover{padding-left:8px}
+  .svc-no{font-family:var(--display);font-size:1.15rem;color:var(--accent);padding-top:2px;line-height:1}
+  .svc h3{font-family:var(--sans);font-size:clamp(.98rem,1.3vw,1.08rem);font-weight:600;letter-spacing:-0.02em;margin-bottom:8px}
+  .svc p{font-size:.9rem;line-height:1.8;max-width:44em}
+  .svc-tags{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;padding-top:2px}
+  .svc-tags span{
+    font-size:.66rem;letter-spacing:.04em;color:var(--muted);
+    border:1px solid var(--line);border-radius:999px;padding:5px 12px;white-space:nowrap;
+    background:rgba(255,255,255,.45);
+  }
+  @media (max-width:900px){
+    .svc{grid-template-columns:42px minmax(0,1fr);gap:10px 14px}
+    .svc-tags{grid-column:2;justify-content:flex-start;padding-top:8px}
+  }
+
+  /* ============ packages ============ */
+  .pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.4vw,18px);align-items:stretch}
+  .pkg{
+    position:relative;border:1px solid var(--line);background:transparent;
+    padding:clamp(26px,2.8vw,38px) clamp(22px,2.4vw,32px);
+    display:flex;flex-direction:column;
+    transition:border-color .3s var(--ease),transform .3s var(--ease),box-shadow .3s var(--ease);
+  }
+  .pkg:hover{border-color:var(--ink);transform:translateY(-3px)}
+  .pkg.featured{background:var(--ink);border-color:var(--ink);color:rgba(248,245,239,.74)}
+  .pkg.featured:hover{border-color:var(--ink)}
+  .pkg-flag{
+    position:absolute;top:clamp(26px,2.8vw,38px);right:clamp(22px,2.4vw,32px);
+    font-size:.55rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600;
+    color:var(--accent-bright);
+  }
+  .pkg .name{font-family:var(--sans);font-size:1rem;font-weight:600;letter-spacing:-0.02em;color:var(--ink);margin-bottom:6px;padding-right:70px}
+  .pkg.featured .name{color:var(--paper)}
+  .pkg .desc{font-size:.78rem;letter-spacing:.02em;color:var(--muted);min-height:2.6em}
+  .pkg .amount{
+    font-family:var(--display);font-size:clamp(2.1rem,3.3vw,2.85rem);line-height:1;
+    color:var(--ink);letter-spacing:-0.02em;margin:26px 0 4px;
+  }
+  .pkg.featured .amount{color:var(--paper)}
+  .pkg .amount small{font-family:var(--sans);font-size:.68rem;letter-spacing:.02em;color:var(--muted);margin-left:7px;font-weight:400}
+  .pkg ul{
+    list-style:none;margin:26px 0 30px;padding:24px 0 0;border-top:1px solid var(--line);
+    display:flex;flex-direction:column;gap:11px;font-size:.84rem;line-height:1.6;
+  }
+  .pkg.featured ul{border-top-color:var(--line-dark);color:rgba(248,245,239,.76)}
+  .pkg li{position:relative;padding-left:17px}
+  .pkg li::before{content:"";position:absolute;left:0;top:.68em;width:6px;height:1px;background:var(--accent)}
+  .pkg.featured li::before{background:var(--accent-bright)}
+  .pkg .go{
+    margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;
+    border-top:1px solid var(--line);padding-top:18px;
+    font-size:.76rem;letter-spacing:.03em;color:var(--ink);transition:color .25s;
+  }
+  .pkg.featured .go{border-top-color:var(--line-dark);color:var(--paper)}
+  .pkg .go:hover{color:var(--accent)}
+  .pkg.featured .go:hover{color:var(--accent-bright)}
+  .pkg-note{
+    display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px);
+    border-top:1px solid var(--line);margin-top:clamp(34px,4.5vw,52px);padding-top:26px;
+    font-size:.82rem;line-height:1.8;color:var(--body);
+  }
+  .pkg-note strong{font-weight:600;color:var(--ink);display:block;margin-bottom:4px;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase}
+  @media (max-width:980px){
+    .pkg-grid{grid-template-columns:1fr}
+    .pkg.featured{order:-1}
+    .pkg-note{grid-template-columns:1fr}
+  }
+
+  /* ============ process ============ */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink)}
+  .step{padding:clamp(24px,3vw,34px) clamp(16px,2.2vw,28px) 0 0;border-right:1px solid var(--line);position:relative}
+  .step:last-child{border-right:0;padding-right:0}
+  .step:not(:first-child){padding-left:clamp(16px,2.2vw,28px)}
+  .step .num{font-family:var(--display);font-size:clamp(1.6rem,2.4vw,2rem);color:var(--accent);line-height:1;display:block;margin-bottom:20px}
+  .step h3{font-family:var(--sans);font-size:.96rem;font-weight:600;letter-spacing:-0.02em;margin-bottom:8px}
+  .step p{font-size:.85rem;line-height:1.8}
+  @media (max-width:880px){
+    .steps{grid-template-columns:1fr 1fr}
+    .step{border-bottom:1px solid var(--line);padding-bottom:26px}
+    .step:nth-child(2){border-right:0}
+    .step:nth-child(3),.step:nth-child(4){border-bottom:0}
+  }
+  @media (max-width:560px){
+    .steps{grid-template-columns:1fr}
+    .step{border-right:0;border-bottom:1px solid var(--line)}
+    .step:not(:first-child){padding-left:0}
+    .step:nth-child(3){border-bottom:1px solid var(--line)}
+  }
+
+  /* ============ contact ============ */
+  .contact{
+    background:var(--ink);color:rgba(248,245,239,.72);
+    padding:clamp(70px,9vw,120px) 0 clamp(50px,6vw,76px);
+  }
+  .contact h2{color:var(--paper);font-family:var(--serif);font-size:clamp(1.9rem,4.4vw,3.6rem);line-height:1.34;letter-spacing:-0.05em;max-width:16em}
+  .contact .sec-label{color:rgba(248,245,239,.5)}
+  .contact .sec-label::after{background:var(--line-dark)}
+  .contact .sec-label b{color:var(--accent-bright)}
+  .contact-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(36px,6vw,88px);align-items:start;margin-top:8px}
+  .contact-copy{margin-top:26px;font-size:.95rem;line-height:1.9;color:rgba(248,245,239,.66);max-width:30em}
+  .mail-link{
+    display:inline-flex;align-items:center;gap:16px;margin-top:32px;
+    border-bottom:1px solid rgba(248,245,239,.4);padding-bottom:10px;
+    font-family:var(--display);font-size:clamp(1.25rem,2.6vw,1.95rem);color:var(--paper);
+    transition:color .25s,border-color .25s;
+  }
+  .mail-link:hover{color:var(--accent-bright);border-color:var(--accent-bright)}
+  .mail-link .ar{font-family:var(--sans);font-size:.72em;transition:transform .3s var(--ease)}
+  .mail-link:hover .ar{transform:translateX(5px)}
+  .contact-hint{margin-top:14px;font-size:.74rem;color:rgba(248,245,239,.42)}
+  .person{border-left:1px solid var(--line-dark);padding-left:clamp(24px,3.4vw,42px)}
+  .person .role{font-size:.58rem;letter-spacing:.24em;text-transform:uppercase;color:var(--accent-bright);font-weight:600;margin-bottom:14px}
+  .person h3{font-family:var(--serif);font-size:1.45rem;color:var(--paper);margin-bottom:4px;letter-spacing:-0.02em}
+  .person .sub{font-size:.74rem;letter-spacing:.04em;color:rgba(248,245,239,.48);margin-bottom:20px}
+  .person p{font-size:.87rem;line-height:1.9;color:rgba(248,245,239,.7)}
+  .cred{margin:22px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px;font-size:.78rem;color:rgba(248,245,239,.56)}
+  .cred li{padding-left:16px;position:relative}
+  .cred li::before{content:"";position:absolute;left:0;top:.72em;width:7px;height:1px;background:rgba(248,245,239,.35)}
+  @media (max-width:880px){
+    .contact-grid{grid-template-columns:1fr;gap:44px}
+    .person{border-left:0;padding-left:0;border-top:1px solid var(--line-dark);padding-top:32px}
+  }
+
+  /* ============ footer ============ */
+  .site-footer{background:var(--ink-deep);color:rgba(248,245,239,.46);padding:30px 0 38px;font-size:.75rem}
+  .footer-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 28px}
+  .footer-brand{font-family:var(--display);font-size:1rem;letter-spacing:.04em;color:rgba(248,245,239,.8)}
+  .footer-links{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center}
+  .footer-links a{transition:color .25s}
+  .footer-links a:hover{color:var(--paper)}
+  .footer-note{margin-top:20px;padding-top:20px;border-top:1px solid rgba(248,245,239,.1);font-size:.7rem;line-height:1.75;color:rgba(248,245,239,.32);max-width:70em}
+
+  /* ============ reveal ============ */
+  .js [data-reveal]{opacity:0;transform:translateY(22px);transition:opacity .95s var(--ease),transform .95s var(--ease)}
+  .js [data-reveal].in{opacity:1;transform:none}
+  .js [data-reveal][data-delay="1"]{transition-delay:.08s}
+  .js [data-reveal][data-delay="2"]{transition-delay:.16s}
+  .js [data-reveal][data-delay="3"]{transition-delay:.24s}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .js [data-reveal]{opacity:1;transform:none;transition:none}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="site-header" id="top">
+  <div class="inner">
+    <a class="brand" href="#top" aria-label="LEAR Marketing 처음으로">LEAR <span>Marketing</span></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#principles">원칙</a>
+      <a href="#diagnosis">진단</a>
+      <a href="#localization">다국어</a>
+      <a href="#services">서비스</a>
+      <a href="#packages">패키지</a>
+    </nav>
+    <div class="head-actions">
+      <a class="pill solid" href="#contact">무료 진단</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menuPanel" aria-label="메뉴 열기">
+        <i></i><i></i>
+      </button>
+    </div>
+  </div>
+  <div class="menu-panel" id="menuPanel">
+    <a href="#principles">원칙</a>
+    <a href="#diagnosis">진단 프레임워크</a>
+    <a href="#localization">다국어 전략</a>
+    <a href="#services">서비스</a>
+    <a href="#packages">패키지와 비용</a>
+    <a href="#process">진행 절차</a>
+    <a href="#contact">문의</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="topline">
+        <span>New York <span class="dot">/</span> New Jersey</span>
+        <span>Digital Marketing Partner</span>
+      </div>
+
+      <h1 class="wordmark">
+        <span class="mark">LEAR MARKETING</span>
+        <span class="company-mark"><span>리어 마케팅</span></span>
+      </h1>
+
+      <div class="hero-body">
+        <h2 data-reveal>예약으로 이어지는 마케팅을,<br>한 사람이 <em>끝까지</em> 봅니다.</h2>
+        <div data-reveal data-delay="1">
+          <p class="hero-lead">
+            뉴욕과 뉴저지의 한인 병원, 한의원, 치과, 피부과 그리고 동네 가게를 위한 디지털 마케팅 파트너입니다.
+            구글 지도부터 예약 화면, 숏폼 영상까지 문의가 지나가는 길을 한 사람이 맡아 관리합니다.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="#contact">무료 현황 진단 받기 <span class="ar">→</span></a>
+            <a class="btn btn-line" href="#packages">패키지와 비용</a>
+          </div>
+        </div>
+      </div>
+
+      <dl class="hero-facts">
+        <div class="fact"><dt>Language</dt><dd>한국어, 영어, 중국어권 동시 대응</dd></div>
+        <div class="fact"><dt>Production</dt><dd>매달 현장에서 직접 촬영과 편집</dd></div>
+        <div class="fact"><dt>Legal</dt><dd>뉴저지주 등록 법인 LEAR ART COMPANY LLC</dd></div>
+      </dl>
+    </div>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-set">
+          <span class="ticker-item">Google Business Profile</span>
+          <span class="ticker-item">Review</span>
+          <span class="ticker-item">Website</span>
+          <span class="ticker-item">Booking Flow</span>
+          <span class="ticker-item">Instagram Reels</span>
+          <span class="ticker-item">TikTok</span>
+          <span class="ticker-item">Xiaohongshu</span>
+          <span class="ticker-item">Monthly Report</span>
+        </div>
+        <div class="ticker-set">
+          <span class="ticker-item">Google Business Profile</span>
+          <span class="ticker-item">Review</span>
+          <span class="ticker-item">Website</span>
+          <span class="ticker-item">Booking Flow</span>
+          <span class="ticker-item">Instagram Reels</span>
+          <span class="ticker-item">TikTok</span>
+          <span class="ticker-item">Xiaohongshu</span>
+          <span class="ticker-item">Monthly Report</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRINCIPLES ================= -->
+  <section class="sec" id="principles">
+    <div class="wrap">
+      <div class="sec-head split">
+        <div data-reveal>
+          <p class="sec-label"><b>01</b> Principles</p>
+          <h2>채널이 늘어날수록,<br>전체를 보는 사람이 필요합니다.</h2>
+        </div>
+        <p class="sec-intro" data-reveal data-delay="1">
+          홈페이지, 구글 지도, 인스타그램을 서로 다른 업체에 나눠 맡기면 잘 만든 화면은 늘어납니다.
+          정작 예약으로 이어지는 길은 아무도 보지 않습니다. 그래서 네 가지를 지킵니다.
+        </p>
+      </div>
+
+      <div class="principle-grid">
+        <article class="principle" data-reveal>
+          <span class="idx">01</span>
+          <div>
+            <h3>채널을 한 사람이 끝까지 봅니다</h3>
+            <p>웹사이트, 구글 비즈니스 프로필, 인스타그램, 틱톡, 샤오홍슈를 같은 담당자가 관리합니다. 예약이 어느 화면에서 끊기는지, 어떤 영상에서 문의가 오는지 한눈에 보입니다.</p>
+          </div>
+        </article>
+        <article class="principle" data-reveal data-delay="1">
+          <span class="idx">02</span>
+          <div>
+            <h3>좋아요가 아니라 예약으로 확인합니다</h3>
+            <p>팔로워 숫자보다 전화 문의, 예약 링크 클릭, 새로 찾아온 손님이 늘었는지를 봅니다. 매달 숫자로 정리해 보여 드리고 다음 달에 바꿀 점을 함께 정합니다.</p>
+          </div>
+        </article>
+        <article class="principle" data-reveal>
+          <span class="idx">03</span>
+          <div>
+            <h3>한국어, 영어, 중국어권을 함께 다룹니다</h3>
+            <p>세 언어권 고객이 각자의 언어로 같은 내용을 봅니다. 병원 안내문이나 예약 안내가 언어마다 달라 생기는 오해를 줄입니다.</p>
+          </div>
+        </article>
+        <article class="principle" data-reveal data-delay="1">
+          <span class="idx">04</span>
+          <div>
+            <h3>직접 찍고 직접 자릅니다</h3>
+            <p>매장과 병원에 직접 나가 촬영하고 편집합니다. 외주 업체를 거치지 않으니 고칠 것이 생기면 그 자리에서 바로 손봅니다.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DIAGNOSIS ================= -->
+  <section class="sec diagnosis" id="diagnosis">
+    <div class="wrap">
+      <div class="sec-head split">
+        <div data-reveal>
+          <p class="sec-label"><b>02</b> Diagnosis</p>
+          <h2>예약은 어디서 새는가.</h2>
+        </div>
+        <p class="leak" data-reveal data-delay="1">
+          다섯 지점 중 하나가 막히면, 나머지 넷이 만든 문의도 그 앞에서 멈춥니다.
+          진단은 이 다섯 곳을 같은 눈으로 보는 일에서 시작합니다.
+        </p>
+      </div>
+
+      <div class="diag-list">
+        <article class="diag-row" data-reveal>
+          <span class="num">01</span>
+          <div>
+            <h3>지도에서 먼저 보이는가</h3>
+            <p class="q">환자가 동네 이름과 진료과를 검색했을 때, 우리 병원이 지도 위에 뜨는지. 영업시간과 전화번호가 지금 것인지.</p>
+          </div>
+          <div class="diag-fix">
+            <b>확인하고 고치는 것</b>
+            구글 비즈니스 프로필의 업종, 영업시간, 전화번호, 사진을 정비하고 주 단위로 게시물을 올립니다.
+          </div>
+        </article>
+
+        <article class="diag-row" data-reveal>
+          <span class="num">02</span>
+          <div>
+            <h3>문의가 끊기지 않는가</h3>
+            <p class="q">휴대폰에서 예약 버튼을 눌렀을 때 폼이 실제로 전송되는지. 전화번호가 예전 번호로 남아 있지 않은지.</p>
+          </div>
+          <div class="diag-fix">
+            <b>확인하고 고치는 것</b>
+            예약 폼과 전화 연결을 직접 눌러 보고, 예약 링크를 하나로 정리합니다. 화면마다 다른 링크를 없앱니다.
+          </div>
+        </article>
+
+        <article class="diag-row" data-reveal>
+          <span class="num">03</span>
+          <div>
+            <h3>3초 안에 붙잡는가</h3>
+            <p class="q">숏폼 영상의 첫 3초에 누가 무엇을 하는지 보이는지. 소리를 꺼도 내용이 이해되는지.</p>
+          </div>
+          <div class="diag-fix">
+            <b>확인하고 고치는 것</b>
+            첫 장면을 다시 설계하고, 자막을 세로 화면 기준으로 배치합니다. 설명은 영상 안에서 끝냅니다.
+          </div>
+        </article>
+
+        <article class="diag-row" data-reveal>
+          <span class="num">04</span>
+          <div>
+            <h3>세 언어가 같은 정보를 보는가</h3>
+            <p class="q">한국어, 영어, 중국어 안내의 진료 시간과 예약 조건이 서로 맞는지. 한쪽에만 있는 안내가 없는지.</p>
+          </div>
+          <div class="diag-fix">
+            <b>확인하고 고치는 것</b>
+            언어별 공통 안내문을 한 장으로 만들고, 예약 전에 꼭 필요한 정보가 세 언어에 같은 순서로 놓이게 합니다.
+          </div>
+        </article>
+
+        <article class="diag-row" data-reveal>
+          <span class="num">05</span>
+          <div>
+            <h3>리뷰에 답하고 있는가</h3>
+            <p class="q">새로 달린 리뷰에 며칠 안에 답이 달리는지. 낮은 별점에 어떤 말로 답하는지.</p>
+          </div>
+          <div class="diag-fix">
+            <b>확인하고 고치는 것</b>
+            하루 안에 1차 답변을 다는 기준을 만들고, 자주 나오는 지적에는 같은 답이 반복되지 않도록 안내문을 고칩니다.
+          </div>
+        </article>
+      </div>
+
+      <div class="diag-foot" data-reveal>
+        <span>다섯 지점을 한 번에 훑는 무료 현황 진단은 30분이면 끝납니다. 고칠 순서와 예상 비용을 문서로 정리해 드립니다.</span>
+        <a class="pill" href="#contact" style="border-color:rgba(248,245,239,.4);color:#F8F5EF">진단 신청하기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LOCALIZATION ================= -->
+  <section class="sec" id="localization">
+    <div class="wrap">
+      <div class="sec-head split">
+        <div data-reveal>
+          <p class="sec-label"><b>03</b> Localization</p>
+          <h2>번역이 아니라,<br>그 언어로 검색되는 일입니다.</h2>
+        </div>
+        <p class="sec-intro" data-reveal data-delay="1">
+          같은 내용을 세 언어로 옮기는 것만으로는 부족합니다. 각 언어권 고객이 실제로 쓰는 검색어와
+          플랫폼, 예약 전에 확인하고 싶어 하는 것이 다릅니다. 세 갈래로 나눠 접근합니다.
+        </p>
+      </div>
+
+      <div class="lang-grid">
+        <article class="lang" data-reveal>
+          <p class="native">한국어<em>Korean</em></p>
+          <h3>지역과 진료과로 찾습니다</h3>
+          <p>동네 이름과 진료과를 붙여 검색하는 경우가 많습니다. 네이버 블로그와 카페, 지도 리뷰를 함께 봅니다.</p>
+          <ul>
+            <li>지역명과 진료과를 조합한 검색어 정리</li>
+            <li>블로그와 지도 리뷰에 같은 정보 유지</li>
+            <li>정중하고 짧은 안내 문장</li>
+          </ul>
+        </article>
+
+        <article class="lang" data-reveal data-delay="1">
+          <p class="native">English<em>영어권</em></p>
+          <h3>가까운 곳과 예약 방법을 봅니다</h3>
+          <p>구글 검색과 지도에서 가까운 곳을 찾고, 예약 절차와 보험 여부를 먼저 확인합니다.</p>
+          <ul>
+            <li>구글 검색 중심의 페이지 구성</li>
+            <li>보험, 주차, 예약 절차를 첫 화면에</li>
+            <li>짧은 문장과 분명한 버튼 이름</li>
+          </ul>
+        </article>
+
+        <article class="lang" data-reveal data-delay="2">
+          <p class="native">中文<em>중국어권</em></p>
+          <h3>사진과 후기로 먼저 판단합니다</h3>
+          <p>샤오홍슈에서 사진과 후기를 보고, 예약 전에 메시지로 묻는 경우가 많습니다. 응답 속도가 곧 인상이 됩니다.</p>
+          <ul>
+            <li>샤오홍슈용 사진과 짧은 후기형 콘텐츠</li>
+            <li>메시지 문의에 빠른 1차 응답</li>
+            <li>세 언어 중 가장 먼저 확인하는 정보 순서로 배치</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section class="sec services" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label" data-reveal><b>04</b> Services</p>
+        <h2 data-reveal>매달 다루는 다섯 가지.</h2>
+        <p class="sec-intro" data-reveal data-delay="1">
+          원장님과 사장님이 손대지 않아도 돌아가도록 필요한 일만 남겼습니다.
+          다섯 가지는 서로 따로 움직이지 않고, 같은 예약을 향해 이어집니다.
+        </p>
+      </div>
+
+      <div class="svc-list">
+        <article class="svc" data-reveal>
+          <span class="svc-no">01</span>
+          <div>
+            <h3>구글 비즈니스 프로필과 리뷰</h3>
+            <p>지도에서 먼저 보이도록 업종, 영업시간, 전화번호를 바로잡고 사진을 정리합니다. 새로 달린 리뷰에는 하루 안에 답을 답니다.</p>
+          </div>
+          <div class="svc-tags"><span>지도 노출</span><span>리뷰 답변</span><span>사진 정리</span></div>
+        </article>
+
+        <article class="svc" data-reveal>
+          <span class="svc-no">02</span>
+          <div>
+            <h3>웹사이트와 예약 동선</h3>
+            <p>휴대폰에서 예약과 문의가 끊기지 않는지 확인합니다. 예약 폼이 전송되지 않거나 전화번호가 예전 번호로 남아 있는 경우가 생각보다 많습니다.</p>
+          </div>
+          <div class="svc-tags"><span>모바일 점검</span><span>예약 폼</span><span>연락처 정비</span></div>
+        </article>
+
+        <article class="svc" data-reveal>
+          <span class="svc-no">03</span>
+          <div>
+            <h3>숏폼 콘텐츠 기획과 촬영, 편집</h3>
+            <p>인스타그램 릴스, 틱톡, 샤오홍슈에 올릴 영상을 한 달 단위로 기획합니다. 현장에서 찍고, 자막 위치까지 모바일 화면에 맞춰 다듬습니다.</p>
+          </div>
+          <div class="svc-tags"><span>릴스</span><span>틱톡</span><span>샤오홍슈</span></div>
+        </article>
+
+        <article class="svc" data-reveal>
+          <span class="svc-no">04</span>
+          <div>
+            <h3>다국어 채널 운영과 고객 소통</h3>
+            <p>한국어, 영어, 중국어권 고객의 댓글과 DM에 답합니다. 자주 나오는 질문은 게시물과 하이라이트로 정리해 두어 직원이 같은 설명을 반복하지 않아도 되게 합니다.</p>
+          </div>
+          <div class="svc-tags"><span>댓글 응대</span><span>DM 응대</span><span>FAQ 정리</span></div>
+        </article>
+
+        <article class="svc" data-reveal>
+          <span class="svc-no">05</span>
+          <div>
+            <h3>월간 성과 리포트</h3>
+            <p>조회수, 저장, 예약 링크 클릭, 전화 문의를 정리해 보내 드리고, 다음 달에 바꿀 점을 함께 정합니다.</p>
+          </div>
+          <div class="svc-tags"><span>월간 리포트</span><span>개선안</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PACKAGES ================= -->
+  <section class="sec" id="packages">
+    <div class="wrap">
+      <div class="sec-head split">
+        <div data-reveal>
+          <p class="sec-label"><b>05</b> Packages</p>
+          <h2>필요한 만큼만, 세 가지로.</h2>
+        </div>
+        <p class="sec-intro" data-reveal data-delay="1">
+          채널을 따로 맡기는 것보다 한 번에 맡기는 편이 촬영과 편집을 함께 쓸 수 있어 비용이 낮습니다.
+          지금 상태를 보고 맞는 지점부터 권해 드립니다.
+        </p>
+      </div>
+
+      <div class="pkg-grid">
+        <article class="pkg" data-reveal>
+          <h3 class="name">1채널 집중 관리</h3>
+          <p class="desc">인스타그램, 틱톡, 샤오홍슈 중 하나</p>
+          <p class="amount">$1,200<small>/월</small></p>
+          <ul>
+            <li>채널 한 곳의 기획, 제작, 운영</li>
+            <li>월 1회 현장 촬영과 편집</li>
+            <li>댓글과 DM 1차 응대</li>
+            <li>구글 프로필 기본 점검</li>
+            <li>월간 성과 리포트</li>
+          </ul>
+          <a class="go" href="#contact">이 패키지로 상담하기 <span>→</span></a>
+        </article>
+
+        <article class="pkg featured" data-reveal data-delay="1">
+          <span class="pkg-flag">가장 많이 선택</span>
+          <h3 class="name">2채널 성장 패키지</h3>
+          <p class="desc">두 채널과 웹사이트 점검</p>
+          <p class="amount">$1,900<small>/월</small></p>
+          <ul>
+            <li>채널 두 곳의 기획, 제작, 운영</li>
+            <li>월 1회 촬영한 영상을 채널별로 다시 편집</li>
+            <li>웹사이트와 예약 동선 점검</li>
+            <li>댓글과 DM 1차 응대</li>
+            <li>채널별 비교 리포트</li>
+          </ul>
+          <a class="go" href="#contact">이 패키지로 상담하기 <span>→</span></a>
+        </article>
+
+        <article class="pkg" data-reveal data-delay="2">
+          <h3 class="name">3채널 풀마케팅</h3>
+          <p class="desc">세 채널과 구글, 웹사이트까지</p>
+          <p class="amount">$2,500<small>/월</small></p>
+          <ul>
+            <li>채널 세 곳의 기획, 제작, 운영</li>
+            <li>구글 비즈니스 프로필과 리뷰 관리</li>
+            <li>웹사이트 정비</li>
+            <li>월 1회 현장 촬영과 채널별 편집</li>
+            <li>월간 성과 리포트와 개선안</li>
+          </ul>
+          <a class="go" href="#contact">이 패키지로 상담하기 <span>→</span></a>
+        </article>
+      </div>
+
+      <div class="pkg-note" data-reveal>
+        <p><strong>3개월 약정</strong>첫 달 채널 세팅과 구글 프로필 기본 정비를 비용 없이 진행합니다.</p>
+        <p><strong>금액 안내</strong>금액은 참고용입니다. 매장 규모와 필요한 채널 수에 따라 제안서에서 조정하고, 촬영 횟수와 광고 집행 비용은 상담할 때 정합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROCESS ================= -->
+  <section class="sec" id="process" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head split">
+        <div data-reveal>
+          <p class="sec-label"><b>06</b> Process</p>
+          <h2>상담부터 리포트까지 네 단계.</h2>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" data-reveal>
+          <span class="num">01</span>
+          <h3>무료 현황 진단</h3>
+          <p>지금 운영 중인 채널을 다섯 지점에서 보고 고칠 곳을 정리해 드립니다. 30분이면 충분합니다.</p>
+        </div>
+        <div class="step" data-reveal data-delay="1">
+          <span class="num">02</span>
+          <h3>맞춤 제안서 미팅</h3>
+          <p>필요한 채널, 비용, 일정을 문서로 정리해 보여 드립니다.</p>
+        </div>
+        <div class="step" data-reveal data-delay="2">
+          <span class="num">03</span>
+          <h3>채널 세팅과 첫 촬영</h3>
+          <p>계정과 프로필을 정리하고, 매장에서 첫 촬영을 진행합니다.</p>
+        </div>
+        <div class="step" data-reveal data-delay="3">
+          <span class="num">04</span>
+          <h3>월간 운영과 리포트</h3>
+          <p>매달 콘텐츠를 올리고 성과를 정리해 보내 드립니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div data-reveal>
+          <p class="sec-label"><b>07</b> Contact</p>
+          <h2>30분이면,<br>어디서 새는지 보입니다.</h2>
+          <p class="contact-copy">
+            매장 이름과 지금 운영 중인 채널 주소를 적어 메일로 보내 주세요.
+            다섯 지점을 확인하고, 무엇부터 손대면 예약이 늘어날지 정리해 회신드립니다.
+          </p>
+          <a class="mail-link" href="mailto:learartcompany@gmail.com?subject=%5BLEAR%20Marketing%5D%20%EB%AC%B4%EB%A3%8C%20%ED%98%84%ED%99%A9%20%EC%A7%84%EB%8B%A8%20%EB%AC%B8%EC%9D%98&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94.%20LEAR%20ART%20COMPANY%EC%97%90%20%EB%AC%B4%EB%A3%8C%20%ED%98%84%ED%99%A9%20%EC%A7%84%EB%8B%A8%EC%9D%84%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.%0A%0A%EB%A7%A4%EC%9E%A5%20%EC%9D%B4%EB%A6%84%3A%0A%EC%97%85%EC%A2%85%3A%0A%EC%A7%80%EA%B8%88%20%EC%9A%B4%EC%98%81%20%EC%A4%91%EC%9D%B8%20%EC%B1%84%EB%84%90%20%EC%A3%BC%EC%86%8C%3A%0A%EC%97%B0%EB%9D%BD%20%EA%B0%80%EB%8A%A5%ED%95%9C%20%EC%8B%9C%EA%B0%84%3A%0A%0A%EA%B0%90%EC%82%AC%ED%95%A9%EB%8B%88%EB%8B%A4.">
+            learartcompany@gmail.com <span class="ar">→</span>
+          </a>
+          <p class="contact-hint">메일을 누르면 문의 양식이 제목과 함께 열립니다.</p>
+        </div>
+
+        <aside class="person" data-reveal data-delay="1">
+          <p class="role">Operator</p>
+          <h3>이다현</h3>
+          <p class="sub">LEAR Marketing 대표</p>
+          <p>
+            뉴욕대학교(NYU) 공연예술경영 석사를 마치고 뉴욕에서 로컬 비즈니스의 소셜 채널을 직접 운영했습니다.
+            무용가로 27년을 일했고 아이들을 가르쳐 왔습니다. 카메라 앞에서 사람이 자연스럽게 말하게 만드는 일,
+            짧은 영상 안에 병원과 가게의 이야기를 담는 일을 합니다.
+          </p>
+          <ul class="cred">
+            <li>NYU 공연예술경영 석사</li>
+            <li>뉴욕 로컬 비즈니스 채널 운영 경험</li>
+            <li>27년 경력 예술가, 교육자 출신</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <span class="footer-brand">LEAR Marketing</span>
+      <div class="footer-links">
+        <span>LEAR ART COMPANY LLC, New Jersey, USA</span>
+        <a href="mailto:learartcompany@gmail.com">learartcompany@gmail.com</a>
+        <a href="#top">맨 위로 ↑</a>
+      </div>
+    </div>
+    <p class="footer-note">
+      이 페이지는 서비스 소개용입니다. 실제 계약 조건은 상담 후 제안서와 계약서로 확정됩니다.
+      © 2026 LEAR ART COMPANY LLC.
+    </p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "LEAR Marketing",
+  "legalName": "LEAR ART COMPANY LLC",
+  "email": "learartcompany@gmail.com",
+  "description": "뉴욕과 뉴저지의 한인 병원, 한의원, 치과, 피부과와 로컬 비즈니스를 위한 디지털 마케팅 서비스. 구글 비즈니스 프로필, 웹사이트와 예약 동선, 숏폼 콘텐츠, 다국어 채널 운영, 월간 리포트.",
+  "areaServed": ["New York", "New Jersey"],
+  "address": {"@type": "PostalAddress", "addressRegion": "NJ", "addressCountry": "US"},
+  "knowsLanguage": ["ko", "en", "zh"]
+}
+</script>
+
+<script>
+  document.documentElement.classList.add('js');
+
+  var header = document.querySelector('.site-header');
+  var onScroll = function () {
+    if (window.scrollY > 10) header.classList.add('is-stuck');
+    else header.classList.remove('is-stuck');
+  };
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  var btn = document.querySelector('.menu-btn');
+  var panel = document.getElementById('menuPanel');
+  if (btn && panel) {
+    var setMenu = function (open) {
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+      panel.style.display = open ? 'block' : 'none';
+    };
+    btn.addEventListener('click', function () {
+      setMenu(btn.getAttribute('aria-expanded') !== 'true');
+    });
+    panel.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () { setMenu(false); });
+    });
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 1020) setMenu(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') setMenu(false);
+    });
+  }
+
+  var items = document.querySelectorAll('[data-reveal]');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -10% 0px', threshold: 0.06 });
+    items.forEach(function (el) { io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.classList.add('in'); });
+  }
+</script>
+</body>
+</html>
