@@ -3,22 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LEAR Marketing | 뉴욕과 뉴저지 병원, 로컬 비즈니스를 위한 디지털 마케팅</title>
-<meta name="description" content="뉴욕과 뉴저지의 한인 병원, 한의원, 치과, 피부과와 동네 가게를 위한 디지털 마케팅 파트너. 구글 비즈니스 프로필, 예약 동선, 숏폼, 다국어 채널을 한 사람이 진단하고 운영합니다.">
+<title>LEAR Marketing | 한인 병원과 매장의 구글 프로필, SNS 관리</title>
+<meta name="description" content="한인 병원과 매장의 구글 비즈니스 프로필과 SNS를 대신 관리합니다. 구글 프로필 정비, 리뷰 답변, 숏폼 촬영과 편집, 한국어와 영어 채널 운영, 월간 리포트. 첫 단계는 30분 무료 진단입니다.">
 <meta name="theme-color" content="#0F1D2B">
 <meta property="og:type" content="website">
-<meta property="og:title" content="LEAR Marketing | 예약으로 이어지는 마케팅">
-<meta property="og:description" content="뉴욕과 뉴저지의 한인 병원과 로컬 비즈니스를 위한 디지털 마케팅. 채널을 한 사람이 끝까지 봅니다.">
+<meta property="og:title" content="LEAR Marketing | 한인 병원과 매장의 구글 프로필, SNS 관리">
+<meta property="og:description" content="구글 프로필, 리뷰 답변, 숏폼 촬영과 업로드를 대신합니다. 가격은 클리닉 규모와 목표에 맞춘 견적으로 안내하고, 첫 단계는 30분 무료 진단입니다.">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://dahyuneda.com/Lear-art-company/">
 <meta property="og:site_name" content="LEAR Marketing">
 <meta property="og:image" content="https://dahyuneda.com/Lear-art-company/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="LEAR Marketing, 뉴욕과 뉴저지 병원과 로컬 비즈니스를 위한 디지털 마케팅">
+<meta property="og:image:alt" content="LEAR Marketing, 한인 병원과 매장의 구글 프로필과 SNS 관리">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="LEAR Marketing | 예약으로 이어지는 마케팅">
-<meta name="twitter:description" content="뉴욕과 뉴저지의 한인 병원과 로컬 비즈니스를 위한 디지털 마케팅.">
+<meta name="twitter:title" content="LEAR Marketing | 한인 병원과 매장의 구글 프로필, SNS 관리">
+<meta name="twitter:description" content="구글 프로필, 리뷰 답변, 숏폼 촬영과 업로드를 대신합니다. 30분 무료 진단으로 시작합니다.">
+<link rel="canonical" href="https://dahyuneda.com/Lear-art-company/">
 <meta name="twitter:image" content="https://dahyuneda.com/Lear-art-company/og.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="format-detection" content="telephone=no">
@@ -180,11 +181,11 @@
     align-items:start;
     margin-top:clamp(40px,5vw,64px);
   }
-  .hero-body h2{
-    font-family:var(--serif);font-size:clamp(1.6rem,3.15vw,2.72rem);
-    line-height:1.42;letter-spacing:-0.045em;color:var(--ink);max-width:14.5em;
+  .hero-body h2,.hero-headline{
+    font-family:var(--serif);font-size:clamp(1.5rem,2.85vw,2.42rem);
+    line-height:1.46;letter-spacing:-0.045em;color:var(--ink);max-width:16em;
   }
-  .hero-body h2 em{font-style:normal;color:var(--accent)}
+  .hero-body h2 em,.hero-headline em{font-style:normal;color:var(--accent)}
   .hero-lead{font-size:.98rem;line-height:1.9;color:var(--body);max-width:34em}
   .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
   .btn{
@@ -200,9 +201,16 @@
   .btn-line{border-color:var(--line);color:var(--ink)}
   .btn-line:hover{border-color:var(--ink)}
   .hero-facts{
-    display:grid;grid-template-columns:repeat(3,1fr);
+    display:grid;grid-template-columns:repeat(4,1fr);
     border-top:1px solid var(--line);margin-top:clamp(40px,6vw,74px);
   }
+  .hero-meta{
+    display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;
+    margin-top:20px;padding-top:18px;border-top:1px solid var(--line);
+    font-size:.74rem;letter-spacing:.02em;color:var(--muted);
+  }
+  .hero-meta a{color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .25s,border-color .25s}
+  .hero-meta a:hover{color:var(--accent);border-color:var(--accent)}
   .fact{padding:22px 26px 26px 0;border-right:1px solid var(--line)}
   .fact:last-child{border-right:0}
   .fact:not(:first-child){padding-left:26px}
@@ -213,6 +221,13 @@
     .topline{font-size:.55rem;letter-spacing:.12em;gap:14px}
     .topline span{white-space:nowrap}
     .topline .partner{display:none}
+  }
+  @media (max-width:1040px){
+    .hero-facts{grid-template-columns:repeat(2,1fr)}
+    .fact{padding:18px 20px 20px 0;border-bottom:1px solid var(--line)}
+    .fact:nth-child(odd){padding-left:0}
+    .fact:nth-child(even){border-right:0;padding-left:20px}
+    .fact:nth-child(3),.fact:nth-child(4){border-bottom:0}
   }
   @media (max-width:900px){
     .hero-body{grid-template-columns:1fr;gap:26px}
@@ -315,6 +330,10 @@
   }
   .diag-row h3{font-family:var(--sans);font-size:clamp(1rem,1.35vw,1.1rem);font-weight:600;letter-spacing:-0.02em;margin-bottom:10px}
   .diag-row .q{font-size:.9rem;line-height:1.8;color:rgba(248,245,239,.66)}
+  .diag-row .q b{
+    display:block;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;
+    color:rgba(248,245,239,.52);font-weight:600;margin-bottom:8px;
+  }
   .diag-fix{font-size:.86rem;line-height:1.8;color:rgba(248,245,239,.72);padding-top:2px}
   .diag-fix b{
     display:block;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;
@@ -328,28 +347,6 @@
   @media (max-width:900px){
     .diag-row{grid-template-columns:52px 1fr;gap:14px 18px}
     .diag-fix{grid-column:2}
-  }
-
-  /* ============ localization ============ */
-  .lang-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
-  .lang{padding:clamp(26px,3vw,38px) clamp(20px,2.6vw,34px) clamp(30px,3.4vw,42px) 0;border-right:1px solid var(--line)}
-  .lang:last-child{border-right:0;padding-right:0}
-  .lang:not(:first-child){padding-left:clamp(20px,2.6vw,34px)}
-  .lang .native{
-    font-family:var(--display);font-size:clamp(1.5rem,2.4vw,2.05rem);line-height:1.1;color:var(--ink);
-    margin-bottom:6px;
-  }
-  .lang .native em{font-style:normal;font-family:var(--sans);font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);font-weight:600;display:block;margin-top:12px}
-  .lang h3{font-family:var(--sans);font-size:.92rem;font-weight:600;margin:20px 0 8px;color:var(--ink);letter-spacing:-0.01em}
-  .lang p{font-size:.86rem;line-height:1.85;color:var(--body)}
-  .lang ul{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:.82rem;line-height:1.65;color:var(--body)}
-  .lang li{padding-left:16px;position:relative}
-  .lang li::before{content:"";position:absolute;left:0;top:.68em;width:7px;height:1px;background:var(--accent)}
-  @media (max-width:860px){
-    .lang-grid{grid-template-columns:1fr}
-    .lang{border-right:0;border-bottom:1px solid var(--line);padding:26px 0 30px}
-    .lang:not(:first-child){padding-left:0}
-    .lang:last-child{border-bottom:0}
   }
 
   /* ============ services ============ */
@@ -400,7 +397,10 @@
     font-family:var(--display);font-size:clamp(2.1rem,3.3vw,2.85rem);line-height:1;
     color:var(--ink);letter-spacing:-0.02em;margin:26px 0 4px;
   }
+  .pkg .amount .sub{display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.01em;color:var(--muted);font-weight:400;margin-top:10px;line-height:1.5}
+  .pkg.featured .amount .sub{color:rgba(248,245,239,.55)}
   .pkg.featured .amount{color:var(--paper)}
+  .pkg .amount.quote{font-family:var(--serif);font-size:clamp(1.45rem,2.3vw,1.95rem);letter-spacing:-0.03em}
   .pkg .amount small{font-family:var(--sans);font-size:.68rem;letter-spacing:.02em;color:var(--muted);margin-left:7px;font-weight:400}
   .pkg ul{
     list-style:none;margin:26px 0 30px;padding:24px 0 0;border-top:1px solid var(--line);
@@ -513,35 +513,35 @@
   <div class="inner">
     <a class="brand" href="#top" aria-label="LEAR Marketing 처음으로">LEAR <span>Marketing</span></a>
     <nav class="nav" aria-label="주요 메뉴">
-      <a href="#principles">원칙</a>
-      <a href="#diagnosis">진단</a>
-      <a href="#localization">다국어</a>
-      <a href="#services">서비스</a>
+      <a href="#how">일하는 방식</a>
+      <a href="#diagnosis">무료 진단</a>
+      <a href="#services">매달 하는 일</a>
       <a href="#packages">패키지</a>
+      <a href="#process">진행 순서</a>
     </nav>
     <div class="head-actions">
-      <a class="pill solid" href="#contact">무료 진단</a>
+      <a class="pill solid" href="#contact">30분 무료 진단</a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menuPanel" aria-label="메뉴 열기">
         <i></i><i></i>
       </button>
     </div>
   </div>
-  <div class="menu-panel" id="menuPanel">
-    <nav class="menu-links" aria-label="모바일 메뉴">
-      <a href="#principles">원칙</a>
-      <a href="#diagnosis">진단 프레임워크</a>
-      <a href="#localization">다국어 전략</a>
-      <a href="#services">서비스</a>
-      <a href="#packages">패키지와 비용</a>
-      <a href="#process">진행 절차</a>
-      <a href="#contact">문의</a>
-    </nav>
-    <div class="menu-foot">
-      <p>Free Diagnosis</p>
-      <a href="mailto:learartcompany@gmail.com">learartcompany@gmail.com</a>
-    </div>
-  </div>
 </header>
+
+<div class="menu-panel" id="menuPanel">
+  <nav class="menu-links" aria-label="모바일 메뉴">
+      <a href="#how">일하는 방식</a>
+      <a href="#diagnosis">무료 진단에서 확인하는 5가지</a>
+      <a href="#services">매달 하는 일</a>
+      <a href="#packages">패키지</a>
+      <a href="#process">진행 순서</a>
+      <a href="#contact">무료 진단 신청</a>
+    </nav>
+  <div class="menu-foot">
+      <p>Free 30-Minute Diagnosis</p>
+      <a href="mailto:learartcompany@gmail.com">learartcompany@gmail.com</a>
+  </div>
+</div>
 
 <main id="main">
 
@@ -550,72 +550,78 @@
     <div class="wrap">
       <div class="topline">
         <span>New York <span class="dot">/</span> New Jersey</span>
-        <span class="partner">Digital Marketing Partner</span>
+        <span class="partner">Hospital and Local Business Marketing</span>
       </div>
 
-      <h1 class="wordmark">
+      <div class="wordmark" aria-hidden="true">
         <span class="mark">LEAR MARKETING</span>
         <span class="company-mark"><span>리어 마케팅</span></span>
-      </h1>
+      </div>
 
       <div class="hero-body">
-        <h2 data-reveal>예약으로 이어지는 마케팅을,<br>한 사람이 <em>끝까지</em> 봅니다.</h2>
+        <h1 class="hero-headline">한인 병원과 매장의<br>구글 프로필과 SNS를<br><em>대신 관리합니다.</em></h1>
         <div data-reveal data-delay="1">
           <p class="hero-lead">
-            뉴욕과 뉴저지의 한인 병원, 한의원, 치과, 피부과 그리고 동네 가게를 위한 디지털 마케팅 파트너입니다.
-            환자가 지도에서 병원을 찾고 예약을 마칠 때까지의 길을, 처음부터 끝까지 같은 담당자가 관리합니다.
+            진료와 매장 운영에 집중하시는 동안 구글 프로필, 리뷰 답변, 숏폼 촬영과 업로드를 맡습니다.
+            비용은 클리닉 규모와 목표에 맞춘 견적으로 안내하고, 첫 단계는 30분 무료 현황 진단입니다.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-dark" href="#contact">무료 현황 진단 받기 <span class="ar">→</span></a>
-            <a class="btn btn-line" href="#packages">패키지와 비용</a>
+            <a class="btn btn-dark" href="#contact">30분 무료 진단 신청 <span class="ar">→</span></a>
+            <a class="btn btn-line" href="#packages">패키지 안내 보기</a>
           </div>
         </div>
       </div>
 
       <dl class="hero-facts">
-        <div class="fact"><dt>Language</dt><dd>한국어, 영어, 중국어권 동시 대응</dd></div>
-        <div class="fact"><dt>Production</dt><dd>매달 현장에서 직접 촬영과 편집</dd></div>
-        <div class="fact"><dt>Legal</dt><dd>뉴저지주 등록 법인 LEAR ART COMPANY LLC</dd></div>
+        <div class="fact"><dt>01</dt><dd>구글 프로필 정비와 리뷰 답변</dd></div>
+        <div class="fact"><dt>02</dt><dd>릴스, 틱톡 촬영과 편집</dd></div>
+        <div class="fact"><dt>03</dt><dd>한국어, 영어 채널 운영</dd></div>
+        <div class="fact"><dt>04</dt><dd>매달 성과 리포트</dd></div>
       </dl>
+
+      <div class="hero-meta">
+        <a href="mailto:learartcompany@gmail.com">learartcompany@gmail.com</a>
+        <span>뉴저지 등록 법인 LEAR ART COMPANY LLC</span>
+      </div>
     </div>
 
     <div class="ticker" aria-hidden="true">
       <div class="ticker-track">
         <div class="ticker-set">
           <span class="ticker-item">Google Business Profile</span>
-          <span class="ticker-item">Review</span>
+          <span class="ticker-item">Review Response</span>
           <span class="ticker-item">Website</span>
           <span class="ticker-item">Booking Flow</span>
           <span class="ticker-item">Instagram Reels</span>
           <span class="ticker-item">TikTok</span>
-          <span class="ticker-item">Xiaohongshu</span>
+          <span class="ticker-item">Short-form Edit</span>
           <span class="ticker-item">Monthly Report</span>
         </div>
         <div class="ticker-set">
           <span class="ticker-item">Google Business Profile</span>
-          <span class="ticker-item">Review</span>
+          <span class="ticker-item">Review Response</span>
           <span class="ticker-item">Website</span>
           <span class="ticker-item">Booking Flow</span>
           <span class="ticker-item">Instagram Reels</span>
           <span class="ticker-item">TikTok</span>
-          <span class="ticker-item">Xiaohongshu</span>
+          <span class="ticker-item">Short-form Edit</span>
           <span class="ticker-item">Monthly Report</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ================= PRINCIPLES ================= -->
-  <section class="sec" id="principles">
+  <!-- ================= HOW WE WORK ================= -->
+  <section class="sec" id="how">
     <div class="wrap">
       <div class="sec-head split">
         <div data-reveal>
-          <p class="sec-label"><b>01</b> Principles</p>
-          <h2>채널이 늘어날수록,<br>전체를 보는 사람이 필요합니다.</h2>
+          <p class="sec-label"><b>01</b> How We Work</p>
+          <h2>이렇게 일합니다.</h2>
         </div>
         <p class="sec-intro" data-reveal data-delay="1">
-          홈페이지, 구글 지도, 인스타그램을 서로 다른 업체에 나눠 맡기면 잘 만든 화면은 늘어납니다.
-          정작 예약으로 이어지는 길은 아무도 보지 않습니다. 그래서 네 가지를 지킵니다.
+          계약 전에 확인하실 수 있게 네 가지를 그대로 적었습니다.
+          웹사이트, 구글 비즈니스 프로필, 인스타그램, 틱톡을 한 사람이 같은 기준으로 관리합니다.
         </p>
       </div>
 
@@ -623,29 +629,29 @@
         <article class="principle" data-reveal>
           <span class="idx">01</span>
           <div>
-            <h3>채널을 한 사람이 끝까지 봅니다</h3>
-            <p>웹사이트, 구글 비즈니스 프로필, 인스타그램, 틱톡, 샤오홍슈를 같은 담당자가 관리합니다. 예약이 어느 화면에서 끊기는지, 어떤 영상에서 문의가 오는지 한눈에 보입니다.</p>
+            <h3>담당자 한 명이 모든 채널을 맡습니다</h3>
+            <p>웹사이트, 구글 비즈니스 프로필, 인스타그램, 틱톡을 같은 담당자가 관리합니다. 수정 요청도 한 사람에게 하시면 됩니다.</p>
           </div>
         </article>
         <article class="principle" data-reveal data-delay="1">
           <span class="idx">02</span>
           <div>
-            <h3>좋아요가 아니라 문의로 확인합니다</h3>
-            <p>팔로워 숫자보다 전화 문의, 예약 링크 클릭, 새로 찾아온 손님이 늘었는지를 봅니다. 매달 숫자로 정리해 보여 드리고 다음 달에 바꿀 점을 함께 정합니다.</p>
+            <h3>매달 숫자로 보고합니다</h3>
+            <p>도달, 저장, 프로필 방문, 문의 수를 매달 리포트로 드립니다. 숫자를 보고 다음 달 콘텐츠 방향을 함께 정합니다.</p>
           </div>
         </article>
         <article class="principle" data-reveal>
           <span class="idx">03</span>
           <div>
-            <h3>한국어, 영어, 중국어권을 함께 다룹니다</h3>
-            <p>세 언어권 고객이 각자의 언어로 같은 내용을 봅니다. 병원 안내문이나 예약 안내가 언어마다 달라 생기는 오해를 줄입니다.</p>
+            <h3>한국어와 영어 채널을 함께 운영합니다</h3>
+            <p>한국어와 영어 채널을 운영하고 댓글과 DM에 답합니다. 언어별 안내에 적힌 진료 시간과 연락처가 서로 같은지도 확인합니다.</p>
           </div>
         </article>
         <article class="principle" data-reveal data-delay="1">
           <span class="idx">04</span>
           <div>
-            <h3>직접 찍고 직접 자릅니다</h3>
-            <p>매장과 병원에 직접 나가 촬영하고 편집합니다. 외주 업체를 거치지 않으니 고칠 것이 생기면 그 자리에서 바로 손봅니다.</p>
+            <h3>촬영과 편집을 직접 합니다</h3>
+            <p>병원과 매장에 직접 가서 찍고, 편집과 자막까지 맡습니다. 외주를 거치지 않아 수정할 부분은 담당자가 직접 고칩니다.</p>
           </div>
         </article>
       </div>
@@ -657,12 +663,12 @@
     <div class="wrap">
       <div class="sec-head split">
         <div data-reveal>
-          <p class="sec-label"><b>02</b> Diagnosis</p>
-          <h2>예약은 어디서 새는가.</h2>
+          <p class="sec-label"><b>02</b> Free Diagnosis</p>
+          <h2>무료 진단에서<br>확인하는 5가지.</h2>
         </div>
         <p class="leak" data-reveal data-delay="1">
-          다섯 지점 중 하나가 막히면, 나머지 넷이 만든 문의도 그 앞에서 멈춥니다.
-          진단은 이 다섯 곳을 같은 눈으로 보는 일에서 시작합니다.
+          환자는 지도와 인스타그램을 보고 병원을 고릅니다.
+          아래 다섯 가지는 지금 직접 확인해 보셔도 됩니다.
         </p>
       </div>
 
@@ -670,118 +676,67 @@
         <article class="diag-row" data-reveal>
           <span class="num">01</span>
           <div>
-            <h3>지도에서 먼저 보이는가</h3>
-            <p class="q">환자가 동네 이름과 진료과를 검색했을 때, 우리 병원이 지도 위에 뜨는지. 영업시간과 전화번호가 지금 것인지.</p>
+            <h3>구글 비즈니스 프로필 정보</h3>
+            <p class="q"><b>확인</b>영업시간, 전화번호, 주소, 업종(진료과)이 지금 정보와 같은가. 사진이 최근 것인가.</p>
           </div>
           <div class="diag-fix">
-            <b>확인하고 고치는 것</b>
-            구글 비즈니스 프로필의 업종, 영업시간, 전화번호, 사진을 정비하고 주 단위로 게시물을 올립니다.
+            <b>조치</b>
+            정보를 고치고 사진을 바꾸고, 게시물을 정기적으로 올립니다.
           </div>
         </article>
 
         <article class="diag-row" data-reveal>
           <span class="num">02</span>
           <div>
-            <h3>문의가 끊기지 않는가</h3>
-            <p class="q">휴대폰에서 예약 버튼을 눌렀을 때 폼이 실제로 전송되는지. 전화번호가 예전 번호로 남아 있지 않은지.</p>
+            <h3>예약 버튼과 전화 연결</h3>
+            <p class="q"><b>확인</b>웹사이트와 구글 프로필의 예약 버튼이 작동하는가. 문의 폼이 실제로 전송되는가. 전화번호가 예전 번호로 남아 있지 않은가.</p>
           </div>
           <div class="diag-fix">
-            <b>확인하고 고치는 것</b>
-            예약 폼과 전화 연결을 직접 눌러 보고, 예약 링크를 하나로 정리합니다. 화면마다 다른 링크를 없앱니다.
+            <b>조치</b>
+            버튼과 폼을 직접 눌러 보고, 예약 링크를 하나로 정리합니다.
           </div>
         </article>
 
         <article class="diag-row" data-reveal>
           <span class="num">03</span>
           <div>
-            <h3>3초 안에 붙잡는가</h3>
-            <p class="q">숏폼 영상의 첫 3초에 누가 무엇을 하는지 보이는지. 소리를 꺼도 내용이 이해되는지.</p>
+            <h3>숏폼 영상 첫 장면과 자막</h3>
+            <p class="q"><b>확인</b>첫 장면에 병원이나 매장 이름, 영상 내용이 보이는가. 소리를 끄고 자막만으로 이해되는가.</p>
           </div>
           <div class="diag-fix">
-            <b>확인하고 고치는 것</b>
-            첫 장면을 다시 설계하고, 자막을 세로 화면 기준으로 배치합니다. 설명은 영상 안에서 끝냅니다.
+            <b>조치</b>
+            첫 장면 구성을 바꾸고 자막을 세로 화면에 맞춰 다시 배치합니다.
           </div>
         </article>
 
         <article class="diag-row" data-reveal>
           <span class="num">04</span>
           <div>
-            <h3>세 언어가 같은 정보를 보는가</h3>
-            <p class="q">한국어, 영어, 중국어 안내의 진료 시간과 예약 조건이 서로 맞는지. 한쪽에만 있는 안내가 없는지.</p>
+            <h3>언어별 안내 정보 일치</h3>
+            <p class="q"><b>확인</b>한국어와 영어 안내에 적힌 진료 시간, 주소, 예약 방법이 서로 같은가.</p>
           </div>
           <div class="diag-fix">
-            <b>확인하고 고치는 것</b>
-            언어별 공통 안내문을 한 장으로 만들고, 예약 전에 꼭 필요한 정보가 세 언어에 같은 순서로 놓이게 합니다.
+            <b>조치</b>
+            다른 부분을 목록으로 정리해 드립니다.
           </div>
         </article>
 
         <article class="diag-row" data-reveal>
           <span class="num">05</span>
           <div>
-            <h3>리뷰에 답하고 있는가</h3>
-            <p class="q">새로 달린 리뷰에 며칠 안에 답이 달리는지. 낮은 별점에 어떤 말로 답하는지.</p>
+            <h3>리뷰 답변 상태</h3>
+            <p class="q"><b>확인</b>최근 리뷰에 답변이 달려 있는가. 답변에 환자의 진료 내용이 드러나지 않는가.</p>
           </div>
           <div class="diag-fix">
-            <b>확인하고 고치는 것</b>
-            하루 안에 1차 답변을 다는 기준을 만들고, 자주 나오는 지적에는 같은 답이 반복되지 않도록 안내문을 고칩니다.
+            <b>조치</b>
+            답변 기준과 기본 답변 문안을 만듭니다.
           </div>
         </article>
       </div>
 
       <div class="diag-foot" data-reveal>
-        <span>다섯 지점을 한 번에 훑는 무료 현황 진단은 30분이면 끝납니다. 고칠 순서와 예상 비용을 문서로 정리해 드립니다.</span>
-        <a class="pill" href="#contact" style="border-color:rgba(248,245,239,.4);color:#F8F5EF">진단 신청하기</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= LOCALIZATION ================= -->
-  <section class="sec" id="localization">
-    <div class="wrap">
-      <div class="sec-head split">
-        <div data-reveal>
-          <p class="sec-label"><b>03</b> Localization</p>
-          <h2>번역이 아니라,<br>그 언어로 검색되는 일입니다.</h2>
-        </div>
-        <p class="sec-intro" data-reveal data-delay="1">
-          같은 내용을 세 언어로 옮기는 것만으로는 부족합니다. 언어권마다 고객이 쓰는 검색어와 플랫폼이 다르고,
-          예약 전에 확인하려는 것도 다릅니다. 그래서 세 갈래로 나눠 접근합니다.
-        </p>
-      </div>
-
-      <div class="lang-grid">
-        <article class="lang" data-reveal>
-          <p class="native">한국어<em>Korean</em></p>
-          <h3>지역과 진료과로 찾습니다</h3>
-          <p>동네 이름과 진료과를 붙여 검색하는 경우가 많습니다. 네이버 블로그와 카페, 지도 리뷰를 함께 봅니다.</p>
-          <ul>
-            <li>지역명과 진료과를 조합한 검색어 정리</li>
-            <li>블로그와 지도 리뷰에 같은 정보 유지</li>
-            <li>정중하고 짧은 안내 문장</li>
-          </ul>
-        </article>
-
-        <article class="lang" data-reveal data-delay="1">
-          <p class="native">English<em>영어권</em></p>
-          <h3>가까운 곳과 예약 방법을 봅니다</h3>
-          <p>구글 검색과 지도에서 가까운 곳을 찾고, 예약 절차와 보험 여부를 먼저 확인합니다.</p>
-          <ul>
-            <li>구글 검색 중심의 페이지 구성</li>
-            <li>보험, 주차, 예약 절차를 첫 화면에</li>
-            <li>짧은 문장과 분명한 버튼 이름</li>
-          </ul>
-        </article>
-
-        <article class="lang" data-reveal data-delay="2">
-          <p class="native">中文<em>중국어권</em></p>
-          <h3>사진과 후기로 먼저 판단합니다</h3>
-          <p>샤오홍슈에서 사진과 후기를 보고, 예약 전에 메시지로 묻는 경우가 많습니다. 응답 속도가 곧 인상이 됩니다.</p>
-          <ul>
-            <li>샤오홍슈용 사진과 짧은 후기형 콘텐츠</li>
-            <li>메시지 문의에 빠른 1차 응답</li>
-            <li>중국어권 고객이 먼저 찾는 정보를 앞에 배치</li>
-          </ul>
-        </article>
+        <span>30분 무료 진단에서 이 다섯 가지를 확인하고, 고칠 순서와 예상 비용을 정리해 드립니다.</span>
+        <a class="pill" href="#contact" style="border-color:rgba(248,245,239,.4);color:#F8F5EF">30분 무료 진단 신청</a>
       </div>
     </div>
   </section>
@@ -789,12 +744,14 @@
   <!-- ================= SERVICES ================= -->
   <section class="sec services" id="services">
     <div class="wrap">
-      <div class="sec-head">
-        <p class="sec-label" data-reveal><b>04</b> Services</p>
-        <h2 data-reveal>매달 다루는 다섯 가지.</h2>
+      <div class="sec-head split">
+        <div data-reveal>
+          <p class="sec-label"><b>03</b> Services</p>
+          <h2>매달 하는 일.</h2>
+        </div>
         <p class="sec-intro" data-reveal data-delay="1">
-          원장님과 사장님이 손대지 않아도 돌아가도록 필요한 일만 남겼습니다.
-          다섯 가지는 서로 따로 움직이지 않고, 같은 예약을 향해 이어집니다.
+          아래 다섯 가지를 맡아서 합니다.
+          채널마다 따로 맡기지 않아도 되게, 한 달 단위로 묶어서 진행합니다.
         </p>
       </div>
 
@@ -803,7 +760,7 @@
           <span class="svc-no">01</span>
           <div>
             <h3>구글 비즈니스 프로필과 리뷰</h3>
-            <p>지도에서 먼저 보이도록 업종, 영업시간, 전화번호를 바로잡고 사진을 정리합니다. 새로 달린 리뷰에는 하루 안에 답을 답니다.</p>
+            <p>영업시간, 사진, 게시물을 정비하고 새 리뷰에 답변을 답니다.</p>
           </div>
           <div class="svc-tags"><span>지도 노출</span><span>리뷰 답변</span><span>사진 정리</span></div>
         </article>
@@ -811,8 +768,8 @@
         <article class="svc" data-reveal>
           <span class="svc-no">02</span>
           <div>
-            <h3>웹사이트와 예약 동선</h3>
-            <p>휴대폰에서 예약과 문의가 끊기지 않는지 확인합니다. 예약 폼이 전송되지 않거나 전화번호가 예전 번호로 남아 있는 경우가 생각보다 많습니다.</p>
+            <h3>웹사이트와 예약, 문의 동선 점검</h3>
+            <p>예약 버튼, 문의 폼, 전화 연결이 제대로 작동하는지 점검합니다.</p>
           </div>
           <div class="svc-tags"><span>모바일 점검</span><span>예약 폼</span><span>연락처 정비</span></div>
         </article>
@@ -820,17 +777,17 @@
         <article class="svc" data-reveal>
           <span class="svc-no">03</span>
           <div>
-            <h3>숏폼 콘텐츠 기획과 촬영, 편집</h3>
-            <p>인스타그램 릴스, 틱톡, 샤오홍슈에 올릴 영상을 한 달 단위로 기획합니다. 현장에서 찍고, 자막 위치까지 모바일 화면에 맞춰 다듬습니다.</p>
+            <h3>숏폼 기획, 촬영, 편집, 업로드</h3>
+            <p>인스타그램 릴스와 틱톡 영상을 기획하고 현장에서 찍어 편집한 뒤 올립니다.</p>
           </div>
-          <div class="svc-tags"><span>릴스</span><span>틱톡</span><span>샤오홍슈</span></div>
+          <div class="svc-tags"><span>릴스</span><span>틱톡</span><span>자막</span></div>
         </article>
 
         <article class="svc" data-reveal>
           <span class="svc-no">04</span>
           <div>
-            <h3>다국어 채널 운영과 고객 소통</h3>
-            <p>한국어, 영어, 중국어권 고객의 댓글과 DM에 답합니다. 자주 나오는 질문은 게시물과 하이라이트로 정리해 두어 직원이 같은 설명을 반복하지 않아도 되게 합니다.</p>
+            <h3>한국어, 영어 채널 운영</h3>
+            <p>채널을 운영하고 댓글과 DM에 답합니다. 자주 나오는 질문은 게시물과 하이라이트로 정리해 둡니다.</p>
           </div>
           <div class="svc-tags"><span>댓글 응대</span><span>DM 응대</span><span>FAQ 정리</span></div>
         </article>
@@ -839,7 +796,7 @@
           <span class="svc-no">05</span>
           <div>
             <h3>월간 성과 리포트</h3>
-            <p>조회수, 저장, 예약 링크 클릭, 전화 문의를 정리해 보내 드리고, 다음 달에 바꿀 점을 함께 정합니다.</p>
+            <p>도달, 저장, 프로필 방문, 문의 수를 정리해 드립니다.</p>
           </div>
           <div class="svc-tags"><span>월간 리포트</span><span>개선안</span></div>
         </article>
@@ -852,20 +809,20 @@
     <div class="wrap">
       <div class="sec-head split">
         <div data-reveal>
-          <p class="sec-label"><b>05</b> Packages</p>
-          <h2>필요한 만큼만, 세 가지로.</h2>
+          <p class="sec-label"><b>04</b> Packages</p>
+          <h2>패키지.</h2>
         </div>
         <p class="sec-intro" data-reveal data-delay="1">
-          채널을 따로 맡기는 것보다 한 번에 맡기는 편이 촬영과 편집을 함께 쓸 수 있어 비용이 낮습니다.
-          지금 상태를 보고 맞는 지점부터 권해 드립니다.
+          채널 수에 따라 세 가지입니다. 묶음 패키지는 한 번 촬영한 영상을 여러 채널에 나눠 쓰는 구조라 채널당 비용이 낮습니다.
+          가격은 클리닉 규모와 목표에 맞춘 견적으로, 30분 무료 진단 뒤에 정리해 드립니다.
         </p>
       </div>
 
       <div class="pkg-grid">
         <article class="pkg" data-reveal>
-          <h3 class="name">1채널 집중 관리</h3>
-          <p class="desc">인스타그램, 틱톡, 샤오홍슈 중 하나</p>
-          <p class="amount">$1,200<small>/월</small></p>
+          <h3 class="name">1채널</h3>
+          <p class="desc">인스타그램, 틱톡 중 1개</p>
+          <p class="amount quote">맞춤 견적</p>
           <ul>
             <li>채널 한 곳의 기획, 제작, 운영</li>
             <li>월 1회 현장 촬영과 편집</li>
@@ -873,42 +830,41 @@
             <li>구글 프로필 기본 점검</li>
             <li>월간 성과 리포트</li>
           </ul>
-          <a class="go" href="#contact">이 패키지로 상담하기 <span>→</span></a>
+          <a class="go" href="#contact">30분 무료 진단 신청 <span>→</span></a>
         </article>
 
         <article class="pkg featured" data-reveal data-delay="1">
           <span class="pkg-flag">추천</span>
-          <h3 class="name">2채널 성장 패키지</h3>
-          <p class="desc">두 채널과 웹사이트 점검</p>
-          <p class="amount">$1,900<small>/월</small></p>
+          <h3 class="name">2채널</h3>
+          <p class="desc">인스타그램과 틱톡</p>
+          <p class="amount quote">맞춤 견적</p>
           <ul>
             <li>채널 두 곳의 기획, 제작, 운영</li>
             <li>월 1회 촬영한 영상을 채널별로 다시 편집</li>
-            <li>웹사이트와 예약 동선 점검</li>
             <li>댓글과 DM 1차 응대</li>
             <li>채널별 비교 리포트</li>
           </ul>
-          <a class="go" href="#contact">이 패키지로 상담하기 <span>→</span></a>
+          <a class="go" href="#contact">30분 무료 진단 신청 <span>→</span></a>
         </article>
 
         <article class="pkg" data-reveal data-delay="2">
-          <h3 class="name">3채널 풀마케팅</h3>
-          <p class="desc">세 채널과 구글, 웹사이트까지</p>
-          <p class="amount">$2,500<small>/월</small></p>
+          <h3 class="name">2채널 + 구글 + 웹사이트</h3>
+          <p class="desc">채널 두 곳과 구글 프로필, 웹사이트 점검</p>
+          <p class="amount quote">맞춤 견적</p>
           <ul>
-            <li>채널 세 곳의 기획, 제작, 운영</li>
+            <li>채널 두 곳의 기획, 제작, 운영</li>
             <li>구글 비즈니스 프로필과 리뷰 관리</li>
-            <li>웹사이트 정비</li>
+            <li>웹사이트와 예약 동선 점검</li>
             <li>월 1회 현장 촬영과 채널별 편집</li>
             <li>월간 성과 리포트와 개선안</li>
           </ul>
-          <a class="go" href="#contact">이 패키지로 상담하기 <span>→</span></a>
+          <a class="go" href="#contact">30분 무료 진단 신청 <span>→</span></a>
         </article>
       </div>
 
       <div class="pkg-note" data-reveal>
-        <p><strong>3개월 약정</strong>첫 달 채널 세팅과 구글 프로필 기본 정비를 비용 없이 진행합니다.</p>
-        <p><strong>금액 안내</strong>금액은 참고용입니다. 매장 규모와 필요한 채널 수에 따라 제안서에서 조정하고, 촬영 횟수와 광고 집행 비용은 상담할 때 정합니다.</p>
+        <p><strong>계약 조건</strong>3개월 약정입니다. 약정 첫 달의 채널 세팅과 구글 프로필 기본 정비는 비용을 받지 않습니다.</p>
+        <p><strong>견적 안내</strong>금액은 클리닉 규모와 목표에 맞춰 제안서에서 정합니다. 촬영 횟수와 광고 집행 비용은 상담할 때 정합니다.</p>
       </div>
     </div>
   </section>
@@ -918,30 +874,30 @@
     <div class="wrap">
       <div class="sec-head split">
         <div data-reveal>
-          <p class="sec-label"><b>06</b> Process</p>
-          <h2>상담부터 리포트까지 네 단계.</h2>
+          <p class="sec-label"><b>05</b> Process</p>
+          <h2>진행 순서.</h2>
         </div>
       </div>
       <div class="steps">
         <div class="step" data-reveal>
           <span class="num">01</span>
-          <h3>무료 현황 진단</h3>
-          <p>지금 운영 중인 채널을 다섯 지점에서 보고 고칠 곳을 정리해 드립니다. 30분이면 충분합니다.</p>
+          <h3>무료 현황 진단 (30분)</h3>
+          <p>지금 운영 중인 채널과 구글 프로필을 다섯 가지 항목으로 확인합니다.</p>
         </div>
         <div class="step" data-reveal data-delay="1">
           <span class="num">02</span>
-          <h3>맞춤 제안서 미팅</h3>
-          <p>필요한 채널, 비용, 일정을 문서로 정리해 보여 드립니다.</p>
+          <h3>제안서 미팅</h3>
+          <p>고칠 순서, 패키지, 비용을 정리한 제안서를 함께 봅니다.</p>
         </div>
         <div class="step" data-reveal data-delay="2">
           <span class="num">03</span>
           <h3>채널 세팅과 첫 촬영</h3>
-          <p>계정과 프로필을 정리하고, 매장에서 첫 촬영을 진행합니다.</p>
+          <p>계정과 프로필을 정리한 뒤 첫 촬영을 진행합니다.</p>
         </div>
         <div class="step" data-reveal data-delay="3">
           <span class="num">04</span>
           <h3>월간 운영과 리포트</h3>
-          <p>매달 콘텐츠를 올리고 성과를 정리해 보내 드립니다.</p>
+          <p>매달 콘텐츠를 올리고 성과 리포트를 드립니다.</p>
         </div>
       </div>
     </div>
@@ -952,31 +908,31 @@
     <div class="wrap">
       <div class="contact-grid">
         <div data-reveal>
-          <p class="sec-label"><b>07</b> Contact</p>
-          <h2>30분이면,<br>어디서 새는지 보입니다.</h2>
+          <p class="sec-label"><b>06</b> Contact</p>
+          <h2>30분 무료 진단<br>신청.</h2>
           <p class="contact-copy">
-            매장 이름과 지금 운영 중인 채널 주소를 적어 메일로 보내 주세요. 진단은 무료이고 30분이면 끝납니다.
-            다섯 지점을 확인하고, 무엇부터 손대면 예약이 늘어날지 정리해 회신드립니다.
+            병원이나 매장 이름, 지금 운영 중인 채널 주소(인스타그램, 구글 지도 링크 등)를 적어 메일로 보내 주세요.
+            30분 진단은 무료입니다. 확인한 내용과 고칠 순서를 정리해 회신드립니다.
           </p>
-          <a class="mail-link" href="mailto:learartcompany@gmail.com?subject=%5BLEAR%20Marketing%5D%20%EB%AC%B4%EB%A3%8C%20%ED%98%84%ED%99%A9%20%EC%A7%84%EB%8B%A8%20%EB%AC%B8%EC%9D%98&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94.%20LEAR%20Marketing%EC%97%90%20%EB%AC%B4%EB%A3%8C%20%ED%98%84%ED%99%A9%20%EC%A7%84%EB%8B%A8%EC%9D%84%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.%0A%0A%EB%A7%A4%EC%9E%A5%20%EC%9D%B4%EB%A6%84%3A%0A%EC%97%85%EC%A2%85%3A%0A%EC%A7%80%EA%B8%88%20%EC%9A%B4%EC%98%81%20%EC%A4%91%EC%9D%B8%20%EC%B1%84%EB%84%90%20%EC%A3%BC%EC%86%8C%3A%0A%EC%97%B0%EB%9D%BD%20%EA%B0%80%EB%8A%A5%ED%95%9C%20%EC%8B%9C%EA%B0%84%3A%0A%0A%EA%B0%90%EC%82%AC%ED%95%A9%EB%8B%88%EB%8B%A4.">
+          <a class="mail-link" href="mailto:learartcompany@gmail.com?subject=%5BLEAR%20Marketing%5D%2030%EB%B6%84%20%EB%AC%B4%EB%A3%8C%20%EC%A7%84%EB%8B%A8%20%EC%8B%A0%EC%B2%AD&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94.%2030%EB%B6%84%20%EB%AC%B4%EB%A3%8C%20%EC%A7%84%EB%8B%A8%EC%9D%84%20%EC%8B%A0%EC%B2%AD%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.%0A%0A%EB%B3%91%EC%9B%90%20%EB%98%90%EB%8A%94%20%EB%A7%A4%EC%9E%A5%20%EC%9D%B4%EB%A6%84%3A%0A%EC%97%85%EC%A2%85%3A%0A%EC%A7%80%EA%B8%88%20%EC%9A%B4%EC%98%81%20%EC%A4%91%EC%9D%B8%20%EC%B1%84%EB%84%90%20%EC%A3%BC%EC%86%8C%3A%0A%EC%97%B0%EB%9D%BD%20%EA%B0%80%EB%8A%A5%ED%95%9C%20%EC%8B%9C%EA%B0%84%3A%0A%0A%EA%B0%90%EC%82%AC%ED%95%A9%EB%8B%88%EB%8B%A4.">
             learartcompany@gmail.com <span class="ar">→</span>
           </a>
           <p class="contact-hint">메일을 누르면 문의 양식이 제목과 함께 열립니다.</p>
         </div>
 
         <aside class="person" data-reveal data-delay="1">
-          <p class="role">Operator</p>
+          <p class="role">대표</p>
           <h3>이다현</h3>
-          <p class="sub">LEAR Marketing 대표</p>
+          <p class="sub">LEAR Marketing 대표 (LEAR ART COMPANY LLC)</p>
           <p>
-            뉴욕대학교(NYU) 공연예술경영 석사를 마치고 뉴욕에서 로컬 비즈니스의 소셜 채널을 직접 운영했습니다.
-            무용가로 27년을 일했고 아이들을 가르쳐 왔습니다. 카메라 앞에서 사람이 자연스럽게 말하게 만드는 일,
-            짧은 영상 안에 병원과 가게의 이야기를 담는 일을 합니다.
+            한인 병원의 인스타그램 채널을 직접 운영하고 있습니다.
+            콘텐츠 기획, 현장 촬영, 영상 편집을 맡아 왔고, 병원과 매장에 직접 가서 찍고 자막까지 다듬습니다.
+            계약하시면 기획부터 업로드, 월간 리포트까지 제가 직접 담당합니다.
           </p>
           <ul class="cred">
-            <li>NYU 공연예술경영 석사</li>
-            <li>뉴욕 로컬 비즈니스 채널 운영 경험</li>
-            <li>27년 경력 예술가, 교육자 출신</li>
+            <li>뉴저지 등록 법인 LEAR ART COMPANY LLC</li>
+            <li>한인 병원 인스타그램 채널 운영</li>
+            <li>현장 촬영, 편집, 자막 직접 진행</li>
           </ul>
         </aside>
       </div>
@@ -1009,10 +965,10 @@
   "name": "LEAR Marketing",
   "legalName": "LEAR ART COMPANY LLC",
   "email": "learartcompany@gmail.com",
-  "description": "뉴욕과 뉴저지의 한인 병원, 한의원, 치과, 피부과와 로컬 비즈니스를 위한 디지털 마케팅 서비스. 구글 비즈니스 프로필, 웹사이트와 예약 동선, 숏폼 콘텐츠, 다국어 채널 운영, 월간 리포트.",
+  "description": "한인 병원과 매장의 구글 비즈니스 프로필과 SNS를 대신 관리합니다. 구글 프로필 정비, 리뷰 답변, 숏폼 촬영과 편집, 한국어와 영어 채널 운영, 월간 성과 리포트.",
   "areaServed": ["New York", "New Jersey"],
   "address": {"@type": "PostalAddress", "addressRegion": "NJ", "addressCountry": "US"},
-  "knowsLanguage": ["ko", "en", "zh"]
+  "knowsLanguage": ["ko", "en"]
 }
 </script>
 
